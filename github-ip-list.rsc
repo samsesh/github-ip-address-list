@@ -436,6 +436,10 @@ add address=132.220.87.64/27 list=GitHub
 add address=132.220.87.96/28 list=GitHub
 add address=132.220.88.0/21 list=GitHub
 add address=132.220.96.0/19 list=GitHub
+add address=134.112.42.64/28 list=GitHub
+add address=134.112.58.144/28 list=GitHub
+add address=134.112.58.160/28 list=GitHub
+add address=134.112.58.176/28 list=GitHub
 add address=134.138.0.0/17 list=GitHub
 add address=134.149.0.0/21 list=GitHub
 add address=134.149.10.0/27 list=GitHub
@@ -896,6 +900,7 @@ add address=172.210.128.0/17 list=GitHub
 add address=172.211.0.0/16 list=GitHub
 add address=172.212.0.0/17 list=GitHub
 add address=172.212.128.0/17 list=GitHub
+add address=172.213.77.160/28 list=GitHub
 add address=172.214.0.0/17 list=GitHub
 add address=172.214.128.0/17 list=GitHub
 add address=172.215.128.0/18 list=GitHub
@@ -1681,6 +1686,7 @@ add address=20.207.73.83/32 list=GitHub
 add address=20.207.73.85/32 list=GitHub
 add address=20.207.73.86/32 list=GitHub
 add address=20.208.89.80/28 list=GitHub
+add address=20.208.91.0/28 list=GitHub
 add address=20.209.0.0/23 list=GitHub
 add address=20.209.10.0/23 list=GitHub
 add address=20.209.100.0/23 list=GitHub
@@ -1738,6 +1744,11 @@ add address=20.209.90.0/23 list=GitHub
 add address=20.209.92.0/23 list=GitHub
 add address=20.209.96.0/23 list=GitHub
 add address=20.209.98.0/23 list=GitHub
+add address=20.215.35.144/28 list=GitHub
+add address=20.215.35.160/28 list=GitHub
+add address=20.215.35.176/28 list=GitHub
+add address=20.215.35.192/28 list=GitHub
+add address=20.215.35.208/28 list=GitHub
 add address=20.217.135.0/32 list=GitHub
 add address=20.217.135.1/32 list=GitHub
 add address=20.217.135.4/32 list=GitHub
@@ -5145,6 +5156,9 @@ add address=4.229.0.0/17 list=GitHub
 add address=4.229.128.0/17 list=GitHub
 add address=4.231.0.0/17 list=GitHub
 add address=4.231.128.0/17 list=GitHub
+add address=4.232.238.192/28 list=GitHub
+add address=4.232.238.208/28 list=GitHub
+add address=4.232.238.80/28 list=GitHub
 add address=4.234.31.128/28 list=GitHub
 add address=4.234.31.32/28 list=GitHub
 add address=4.234.47.112/28 list=GitHub
@@ -8371,6 +8385,7 @@ add address=74.158.128.0/17 list=GitHub
 add address=74.158.248.0/28 list=GitHub
 add address=74.159.0.0/17 list=GitHub
 add address=74.159.128.0/17 list=GitHub
+add address=74.161.57.176/28 list=GitHub
 add address=74.161.79.192/28 list=GitHub
 add address=74.178.0.0/17 list=GitHub
 add address=74.178.128.0/17 list=GitHub
@@ -8510,6 +8525,11 @@ add address=9.234.106.48/28 list=GitHub
 add address=9.234.128.0/17 list=GitHub
 add address=9.234.98.160/28 list=GitHub
 add address=9.234.98.176/28 list=GitHub
+add address=9.235.100.0/28 list=GitHub
+add address=9.235.28.112/28 list=GitHub
+add address=9.235.30.16/28 list=GitHub
+add address=9.235.30.32/28 list=GitHub
+add address=9.235.83.0/28 list=GitHub
 add address=94.245.104.0/21 list=GitHub
 add address=94.245.117.96/27 list=GitHub
 add address=94.245.118.0/25 list=GitHub

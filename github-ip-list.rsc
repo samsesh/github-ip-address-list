@@ -832,8 +832,11 @@ add address=172.130.201.80/28 list=GitHub
 add address=172.130.45.112/28 list=GitHub
 add address=172.130.99.48/28 list=GitHub
 add address=172.131.0.0/16 list=GitHub
+add address=172.131.120.80/28 list=GitHub
 add address=172.132.0.0/17 list=GitHub
 add address=172.134.0.0/16 list=GitHub
+add address=172.134.120.128/28 list=GitHub
+add address=172.134.53.0/28 list=GitHub
 add address=172.138.0.0/16 list=GitHub
 add address=172.139.0.0/17 list=GitHub
 add address=172.139.128.0/17 list=GitHub
@@ -848,6 +851,7 @@ add address=172.148.0.0/17 list=GitHub
 add address=172.149.0.0/17 list=GitHub
 add address=172.168.0.0/15 list=GitHub
 add address=172.170.0.0/16 list=GitHub
+add address=172.170.96.144/28 list=GitHub
 add address=172.171.0.0/19 list=GitHub
 add address=172.171.128.0/17 list=GitHub
 add address=172.171.32.0/19 list=GitHub
